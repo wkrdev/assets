@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wave-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f8fc" />
+      <stop offset="100%" stop-color="#eaedf6" />
+    </linearGradient>
+
+    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6674a8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6674a8" stop-opacity="0.03" />
+    </linearGradient>
+
+    <linearGradient id="wave-2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e5b8c" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8b98c7" stop-opacity="0.04" />
+    </linearGradient>
+
+    <radialGradient id="center-highlight" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#6674a8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#6674a8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#wave-bg)" />
+
+  
+  <ellipse cx="960" cy="540" rx="580" ry="420" fill="url(#center-highlight)" />
+
+  
+  <path d="M0,720 C480,620 720,920 1240,760 C1560,660 1760,520 1920,560 L1920,1080 L0,1080 Z" fill="url(#wave-1)" />
+  <path d="M0,840 C420,940 880,680 1380,820 C1660,900 1820,780 1920,740 L1920,1080 L0,1080 Z" fill="url(#wave-2)" />
+
+  
+  <path d="M1100,0 C1280,260 1580,340 1920,280 L1920,0 Z" fill="url(#wave-1)" />
+</svg>
